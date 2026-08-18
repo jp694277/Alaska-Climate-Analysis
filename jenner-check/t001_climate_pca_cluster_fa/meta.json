@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_climate_pca_cluster_fa",
+  "source_file": "報告.sas",
+  "source_blob_sha": "662dd225ee1fad7f5b8756293aa8c97682ba4a21",
+  "source_commit": "383f1c6b125efa67c93f8702eee3949b076740f3",
+  "notes": "Full multivariate pipeline from the author's 報告.sas (hierarchical clustering, PCA, factor analysis) on 17 Alaska climate indices (AO, NPI, Temp, Rain, Ice family). Original PROC IMPORT reads a local climate.xls (hardcoded Windows path) not available here, replaced with an inline 20-row DATA step at the same 17 column names and realistic value ranges for these indices. PROC FACTOR's abbreviated display options (S C EV RES) were rewritten to their documented long forms (SIMPLE CORR EIGENVECTORS RESIDUALS) after self-check surfaced a Jenner parser bug on the abbreviations (filed as a regression test upstream in set/; not the author's error -- see PR notes). All PROC logic, variable lists, and analysis stages otherwise unmodified."
+}
