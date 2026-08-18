@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T03:20:00Z",
+  "_captured_run_id": "r_a2e906f7543247f8ac66ae130864c559",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote climate (20 rows, 18 columns).",
+    "NOTE: PROC CLUSTER: 20 observations, 17 variables clustered using Average method",
+    "NOTE: PROC TREE: Extracted 4 clusters using Python/scipy",
+    "NOTE: PROC PRINCOMP completed.",
+    "NOTE: PROC FACTOR completed."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
